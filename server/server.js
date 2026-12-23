@@ -14,7 +14,8 @@ app.use(express.json());
 app.use(cors({
     origin: [
         "http://localhost:5173",
-        "https://todo-app-rho-one-15.vercel.app"
+        "https://todo-app-rho-one-15.vercel.app",
+        "https://todo-app-anubhav7.vercel.app"
     ],
     methods: ["GET", "POST", "PUT", "DELETE"],
     credentials: true
